@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1773273557 source:/home/isaac07/Proyectos/cpp/ListasEnlazadas/ListaSimple.cpp
+	"ListaSimple.hpp"
+	<iostream>
+
+1773273262 /home/isaac07/Proyectos/cpp/ListasEnlazadas/ListaSimple.hpp
+
+1773272638 source:/home/isaac07/Proyectos/cpp/ListasEnlazadas/main.cpp
+	<iostream>
+	"ListaSimple.hpp"
+
